@@ -44,10 +44,10 @@
 
 // Add, remove, or reorder modules to customize your CV content
 #import-modules((
-  "education",
   "professional",
-  "projects",
-  "certificates",
-  "publications",
+  "education",
   "skills",
+  "certificates",
+  "projects"/*,
+  "publications"*/
 ))
