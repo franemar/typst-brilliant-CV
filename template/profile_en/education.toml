@@ -1,0 +1,38 @@
+[[education]]
+title= "Master of Data Science"
+society= "Aurora State University"
+date= "2015 - 2017"
+location= "Aurora, WA"
+logo={image="/template/assets/logos/aurora_state.png", alt="Aurora State University logo"}
+description= [
+  "Thesis: Predicting Customer Churn in Telecommunications Industry using Machine Learning Algorithms and Network Analysis",
+  "Course: Big Data Systems and Technologies | Data Mining and Exploration | Natural Language Processing",
+]
+
+
+[[education]]
+title= "Bachelor of Science in Computer Science"
+society= "Aurora State University"
+date= "2011 - 2015"
+location= "Aurora, WA"
+logo={image="/template/assets/logos/aurora_state.png", alt= "Aurora State University logo"}
+description= [
+  "Thesis: Exploring the Use of Machine Learning Algorithms for Predicting Stock Prices: A Comparative Study of Regression and Time-Series Models",
+  "Course: Database Systems | Computer Networks | Software Engineering | Artificial Intelligence",
+  "GPA: 3.8/4.0, Magna Cum Laude",
+]
+tags=["Computer Science", "Machine Learning", "Statistics"]
+
+
+# Example with multiple date periods (study abroad program)
+[[education]]
+title= "Exchange Student Program"
+society= "Technical University of Munich"
+date=["Fall 2016", "Spring 2017"]
+location= "Germany"
+description= [
+  "Specialized courses in Advanced Algorithms and Data Structures",
+  "Research project on Distributed Computing Systems",
+]
+logo={image="/template/assets/logos/Technical-University-of-Munich_thumb-750x750.png", alt= "Technical University of Munich logo"}
+

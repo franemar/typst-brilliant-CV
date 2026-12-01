@@ -1,0 +1,12 @@
+[[certificates]]
+date = "2022"
+title = "AWS Certified Security - Specialty"
+issuer = "Amazon Web Services (AWS)"
+url = "https://aws.amazon.com/certification/"
+location = "Online"
+
+[[certificates]]
+date = "2021"
+title = "Data Science Excellence Award"
+issuer = "XYZ Corporation"
+location = "San Francisco, CA"
