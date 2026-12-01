@@ -42,3 +42,10 @@
   type: [Personal Interests],
   info: [Swimming #h-bar() Cooking #h-bar() Reading #h-bar() Photography],
 )
+
+#cv-skill(
+  type: [Leadership, Mentoring & Community],
+  info: [Team Leadership #h-bar() Mentorship #h-bar() Community Engagement],
+)
+
+
