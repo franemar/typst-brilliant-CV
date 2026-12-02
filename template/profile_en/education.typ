@@ -17,7 +17,7 @@
       edu.logo.image,
       alt: edu.logo.alt,
     ),
-    description: list(..edu.description)/*,
-    tags: edu.at("tags", default: []),*/
+    description: list(..edu.description),
+    tags: edu.at("tags", default: ())
   )
 ]
