@@ -1,0 +1,37 @@
+[[skills]]
+type= "Languages"
+info= "English (Native)  |  French (Fluent)  |  Chinese (Conversational)"
+
+
+[[skills]]
+type= "Programming"
+info= "Python  |  SQL  |  R"
+level= 5
+
+
+[[skills]]
+type= "Tech Stack"
+info= "Tableau  |  Snowflake  |  AWS  |  Docker  |  Git"
+
+
+[[skills]]
+type= "Frameworks & Libraries"
+info= "Pandas  |  NumPy  |  Scikit-learn  |  TensorFlow  |  FastAPI"
+
+
+[[skills]]
+type= "Certifications"
+tags=["AWS Security",
+    "Tableau Desktop",
+    "Applied Data Science",
+    "SQL Fundamentals"]
+
+
+[[skills]]
+type= "Personal Interests"
+info= "Swimming  |  Cooking  |  Reading  |  Photography"
+
+
+[[skills]]
+type= "Leadership, Mentoring & Community"
+info= "Team Leadership  |  Mentorship  |  Community Engagement"
