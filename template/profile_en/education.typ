@@ -5,13 +5,20 @@
 #cv-section("Education")
 
 #let education = toml("education.toml")
+#let date = ""
 
-#for edu in education.education [
+#for edu in education.education {
 
-  #cv-entry(
+  if type(edu.date) == array {
+    date = list(..edu.date, tight: false)
+  } else {
+    date = edu.date
+  }
+
+  cv-entry(
     title: edu.title,
     society: edu.society,
-    date: edu.date,
+    date: date,
     location: edu.location,
     logo: image(
       edu.logo.image,
@@ -20,4 +27,4 @@
     description: list(..edu.description),
     tags: edu.at("tags", default: ())
   )
-]
+}
