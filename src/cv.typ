@@ -1204,6 +1204,7 @@
       honor-title-style(title)
     } else if url != "" {
       [
+        #show link: underline
         #honor-title-style(link(url)[#title]), #honor-issuer-style(issuer)
       ]
     } else {

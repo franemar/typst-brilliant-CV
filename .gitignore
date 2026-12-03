@@ -18,3 +18,5 @@ docs/web/docs/assets/components/
 # Tytanic ephemeral test output (per-run rendered PDFs/PNGs)
 tests/**/out/
 tests/**/diff/
+
+data/

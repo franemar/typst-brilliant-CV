@@ -259,3 +259,9 @@ compare-build baseline:
     @echo "🏗️  Building current version..."
     @just build
     @just compare "{{baseline}}" temp/cv.pdf
+
+compile-with-extra-toml-datafiles:
+    @echo "🏗️  Compiling with extra TOML data files..."
+    @mkdir -p temp
+    @typst compile --root . --input input_path=/data/input template/cv.typ
+    @echo "✅ Compilation complete at temp/cv.pdf"
