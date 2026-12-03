@@ -6,10 +6,24 @@
 
 #cv-section("Professional Experience")
 
-#let entry = toml("professional.toml")
+#let input-path = sys.inputs.at("input_path", default: ".")
+#let entry = toml(input-path + "/professional.toml")
 #let date = ""
+#let logo = ""
 
 #for entry in entry.entry {
+
+  if entry.entry-type == "root" or entry.entry-type == "full" {
+
+    if entry.logo != "" {
+      logo = image(
+        entry.logo.image,
+        alt: entry.logo.alt,
+      )
+    } else {
+      logo = ""
+    }
+  }
 
   if entry.entry-type == "detail" or entry.entry-type == "full" {
 
@@ -26,10 +40,7 @@
         society: entry.society,
         date: date,
         location: entry.location,
-        logo: image(
-          entry.logo.image,
-          alt: entry.logo.alt,
-        ),
+        logo: logo,
         description: list(..entry.description),
         tags: entry.at("tags", default: ())
       )
@@ -51,10 +62,7 @@
     cv-entry-start(
       society: entry.society,
       location: entry.location,
-      logo: image(
-        entry.logo.image,
-        alt: entry.logo.alt,
-      )
+      logo: logo
     )
   }
 }

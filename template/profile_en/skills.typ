@@ -6,7 +6,8 @@
 
 #cv-section("Skills")
 
-#let skills = toml("skills.toml")
+#let input-path = sys.inputs.at("input_path", default: ".")
+#let skills = toml(input-path + "/skills.toml")
 #let info = ""
 
 #for skill in skills.skills {

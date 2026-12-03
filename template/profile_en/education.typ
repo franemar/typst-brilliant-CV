@@ -4,8 +4,10 @@
 
 #cv-section("Education")
 
-#let education = toml("education.toml")
+#let input-path = sys.inputs.at("input_path", default: ".")
+#let education = toml(input-path + "/education.toml")
 #let date = ""
+#let logo = ""
 
 #for edu in education.education {
 
@@ -15,15 +17,21 @@
     date = edu.date
   }
 
+  if edu.logo != "" {
+      logo = image(
+        edu.logo.image,
+        alt: edu.logo.alt,
+      )
+  } else {
+    logo = ""
+  }
+
   cv-entry(
     title: edu.title,
     society: edu.society,
     date: date,
     location: edu.location,
-    logo: image(
-      edu.logo.image,
-      alt: edu.logo.alt,
-    ),
+    logo: logo,
     description: list(..edu.description),
     tags: edu.at("tags", default: ())
   )

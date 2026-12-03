@@ -14,7 +14,9 @@
 // Switch profile at compile time:
 //   typst compile cv.typ --input profile=fr
 #let profile = sys.inputs.at("profile", default: "en")
-#let metadata = toml("profile_" + profile + "/metadata.toml")
+#let input-path = sys.inputs.at("input_path", default: "profile_" + profile)
+#let metadata = toml(input-path + "/metadata.toml")
+
 
 #let import-modules(modules) = {
   for module in modules {

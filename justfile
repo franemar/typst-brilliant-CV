@@ -264,4 +264,4 @@ compile-with-extra-toml-datafiles:
     @echo "🏗️  Compiling with extra TOML data files..."
     @mkdir -p temp
     @typst compile --root . --input input_path=/data/input template/cv.typ
-    @echo "✅ Compilation complete at temp/cv.pdf"
+    @echo "✅ Compilation complete at template/profile_{}/cv.pdf"
