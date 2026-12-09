@@ -48,8 +48,10 @@
 #import-modules((
   "professional",
   "education",
-  "skills",
+  "competencies",
   "certificates",
-  "projects"/*,
+  "skills",
+  /*,
+  "projects",
   "publications"*/
 ))
