@@ -66,3 +66,8 @@
     )
   }
 }
+
+//Allow to set the section break after the last entry
+#if "section-break" in entry {
+  eval(entry.section-break)
+}

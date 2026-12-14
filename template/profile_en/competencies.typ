@@ -36,5 +36,7 @@
   ]
 }
 
-
-
+//Allow to set the section break after the last entry
+#if "section-break" in skills {
+  eval(skills.section-break)
+}

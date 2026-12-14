@@ -16,3 +16,9 @@
   )
   
 ]
+
+
+//Allow to set the section break after the last entry
+#if "section-break" in certificates {
+  eval(certificates.section-break)
+}

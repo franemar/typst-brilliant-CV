@@ -36,3 +36,8 @@
     tags: edu.at("tags", default: ())
   )
 }
+
+//Allow to set the section break after the last entry
+#if "section-break" in education {
+  eval(education.section-break)
+}

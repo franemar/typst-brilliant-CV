@@ -1,3 +1,5 @@
+section-break = "linebreak()"
+
 [[education]]
 title= "Master of Data Science"
 society= "Aurora State University"

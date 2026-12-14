@@ -267,6 +267,12 @@ compile-sample:
     @echo "✅ Compilation complete at template/profile_{}/cv.pdf"
 
 
+set-input-path:
+    @echo "🔗 Setting up input path..."
+    @mkdir -p ./data/input
+    @ln -s /mnt/extra/* ./data/input ||  @echo "Input path setup failed"
+
+
 compile-with-extra-toml-datafiles:
     @echo "🏗️  Compiling with extra TOML data files..."
     @mkdir -p temp

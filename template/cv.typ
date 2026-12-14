@@ -55,3 +55,5 @@
   "projects",
   "publications"*/
 ))
+
+//Create CV/Letter version function: version(..int array) → version and print them
