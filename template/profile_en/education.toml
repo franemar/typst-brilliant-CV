@@ -1,4 +1,4 @@
-section-break = "linebreak()"
+section-break = "pagebreak()"
 
 [[education]]
 title= "Master of Data Science"

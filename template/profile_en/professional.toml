@@ -1,4 +1,4 @@
-section-break = "pagebreak()"
+section-break = "linebreak()"
 
 [[entry]]
 entry-type= "root"
