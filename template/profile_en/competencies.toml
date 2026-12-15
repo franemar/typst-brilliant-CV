@@ -1,5 +1,13 @@
 section-break = "linebreak()"
 
 [[competencies ]]
-type= "Leadership, Mentoring & Community"
-info= "Team Leadership  |  Mentorship  |  Community Engagement"
+type="\u2022"
+info= "Team Leadership"
+
+[[competencies ]]
+type="\u2022"
+info= "Mentorship"
+
+[[competencies ]]
+type="\u2022"
+info= "Community Engagement"
