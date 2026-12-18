@@ -9,7 +9,14 @@
 #let input-path = sys.inputs.at("input_path", default: ".")
 #let summary = toml(input-path + "/summary.toml")
 
-#str("  ") #summary.summary
+#set par(first-line-indent: (
+  amount: 1.5em,
+  all: true,
+),
+  justify: true,
+)
+
+#summary.summary
 
 
 //Allow to set the section break after the last entry
