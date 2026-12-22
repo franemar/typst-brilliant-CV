@@ -77,7 +77,10 @@
       [
         #sc.step()
         #if "section-continuation-msg" in professional {
-          [#professional.section-continuation-msg #context sc.display())]
+          [
+           #set text(8pt)
+           #professional.section-continuation-msg #context sc.display())
+          ]
         }
       ]
     }
