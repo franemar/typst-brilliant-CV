@@ -1,4 +1,5 @@
 section-break = "linebreak()"
+section-continuation-msg = "Jhon Doe | Professional Experience (continued, page "
 
 [[entry]]
 entry-type= "root"
